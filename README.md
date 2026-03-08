@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Aplikasi Data Kendaraan
 
 ## Deskripsi
@@ -28,3 +29,7 @@ views : berisi tampilan halaman web
 4. Jalankan Apache dan MySQL
 5. Jalankan di browser dengan alamat
    http://localhost/kendaraan_app/views/index.php
+=======
+# sistem_kendaraan_app
+Aplikasi manajemen data kendaraan berbasis PHP menggunakan OOP dan database MySQL.
+>>>>>>> f790de9668925719fc24c768a4767586f55524a5
